@@ -28,4 +28,4 @@ Berlin, Germany
 ---
 
 ## 📫 Connect with me
-- LinkedIn: (add your link here)
+- LinkedIn: https://www.linkedin.com/in/devansh-gupta-b4ba9a208/
