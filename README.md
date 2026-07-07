@@ -1,16 +1,16 @@
 # Devansh.gupta.ai
 # Hi, I'm Devansh Gupta 👋
 
-🎓 MSc Data Science, AI & Digital Business (Germany)  
-🚗 Background in Automobile Engineering + Business  
-📊 Interested in Data Science, NLP & Big Data Analytics  
+ MSc Data Science, AI & Digital Business (Germany)  
+ Background in Automobile Engineering + Business  
+ Interested in Data Science, NLP & Big Data Analytics  
 
 ---
 
 ## 💼 Projects
-- 🚗 Car Price Prediction (Machine Learning)
-- 📊 Used Cars Data Analysis (EDA & Visualization)
-- 🤖 NLP Projects (Text Classification, Topic Modeling)
+-  Car Price Prediction (Machine Learning)
+-  Used Cars Data Analysis (EDA & Visualization)
+-  NLP Projects (Text Classification, Topic Modeling)
 
 ---
 
